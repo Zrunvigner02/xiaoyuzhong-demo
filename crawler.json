@@ -1,0 +1,47 @@
+{
+  "concurrency": 3,
+  "per_domain_delay": 3.0,
+  "max_retries": 5,
+  "initial_backoff": 2.0,
+  "circuit_breaker_threshold": 5,
+  "circuit_breaker_cooldown": 600,
+  "user_agents": [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 Edg/124.0.0.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:126.0) Gecko/20100101 Firefox/126.0"
+  ],
+  "proxies": [
+    "http://127.0.0.1:7890",
+    "http://127.0.0.1:10809",
+    "http://127.0.0.1:10808",
+    "http://127.0.0.1:1080",
+    "socks5://127.0.0.1:1080",
+    "http://127.0.0.1:2080",
+    "http://127.0.0.1:9090"
+  ],
+  "respect_robots": false,
+  "http2": false,
+  "target_lang": null,
+  "disable_wikipedia_api": false,
+  "min_content_length": 50,
+  "request_timeout": 30,
+  "language_settings": {
+    "ace_Latn": {
+      "accept_language": "ace-ID,ace;q=0.9",
+      "min_content_length": 100
+    },
+    "amh_Ethi": {
+      "accept_language": "am-ET,am;q=0.9",
+      "min_content_length": 150
+    },
+    "azb_Arab": {
+      "accept_language": "azb-IR,azb;q=0.9,fa;q=0.8",
+      "min_content_length": 100,
+      "playwright": true
+    }
+  },
+  "playwright_fallback": true,
+  "debug": true
+}

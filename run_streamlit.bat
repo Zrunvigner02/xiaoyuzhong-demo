@@ -1,0 +1,6 @@
+@echo off
+REM 启动 Streamlit 的便捷脚本（在项目根双击或在 PowerShell 中运行）
+echo Activating conda 'base' environment (if available)...
+call conda activate base 2>nul || call D:\conda\Scripts\activate.bat base 2>nul
+echo Running Streamlit...
+python -m streamlit run src/app/streamlit_app.py %*
